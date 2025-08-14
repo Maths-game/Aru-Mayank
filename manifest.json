@@ -1,0 +1,9 @@
+{
+    "name": "Aru - Kids Learning App",
+    "short_name": "Aru",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4CAF50",
+    "icons": []
+}
